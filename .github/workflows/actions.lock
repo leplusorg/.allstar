@@ -26,7 +26,7 @@ workflows:
     '.github/workflows/scorecards.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@v4.39.5'
-        - 'ossf/scorecard-action@v2.4.4'
+        - 'ossf/scorecard-action@v2.6.0'
     '.github/workflows/super-linter.yml':
         - 'actions/checkout@v7.0.1'
         - 'super-linter/super-linter@v9.0.0'
@@ -61,9 +61,9 @@ dependencies:
         commit: 'sha1-08976cb623803b1b36d7112d4ff9f59eae704de0'
         owner_id: 6154722
         repo_id: 204574904
-    'ossf/scorecard-action@v2.4.4':
-        ref: 'v2.4.4'
-        commit: 'sha1-2d1146689b8cda280b9bc96326124645441f03bc'
+    'ossf/scorecard-action@v2.6.0':
+        ref: 'v2.6.0'
+        commit: 'sha1-23f22cd43608bae7a1f1fa2603d7314dee9538a5'
         owner_id: 67707773
         repo_id: 421101922
     'super-linter/super-linter@v9.0.0':
