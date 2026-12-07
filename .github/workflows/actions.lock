@@ -18,7 +18,7 @@ workflows:
     '.github/workflows/msdo.yml':
         - 'actions/checkout@v7.0.1'
         - 'github/codeql-action@v4.39.5'
-        - 'microsoft/security-devops-action@v1.12.0'
+        - 'microsoft/security-devops-action@v1.12.1'
     '.github/workflows/osv-scanner-pr.yml':
         - 'actions/download-artifact@v8.0.2'
     '.github/workflows/osv-scanner.yml':
@@ -56,9 +56,9 @@ dependencies:
         commit: 'sha1-4b5047945a44163b94642a1cecc0d93a3f428cc6'
         owner_id: 6154722
         repo_id: 279718209
-    'microsoft/security-devops-action@v1.12.0':
-        ref: 'v1.12.0'
-        commit: 'sha1-08976cb623803b1b36d7112d4ff9f59eae704de0'
+    'microsoft/security-devops-action@v1.12.1':
+        ref: 'v1.12.1'
+        commit: 'sha1-cf28f87c67770dbaa208cce3665fafc849f77507'
         owner_id: 6154722
         repo_id: 204574904
     'ossf/scorecard-action@v2.4.4':
